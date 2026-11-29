@@ -376,6 +376,7 @@ The rest is just a compilation of my own research. If you are interested, an HTM
 | [FBI Internet Crime Complaint Center (IC3)](https://www.ic3.gov/Home/IndustryAlerts) | Everything's in the title |
 | [Centralised podcast themed ICS](https://www.listennotes.com/playlists/beerisac-otics-security-podcast-playlist-j-G0QwC8Zsu/episodes/) | A list of ICS themed podcast |
 | [Industrial Cyber news outlet](https://industrialcyber.co/) | Centralised info about vendor news and other articles on ICS and OT |
+| [Industrial Cyber Brief](https://brief.girder.in/) | A morning briefing on OT/ICS security news. Each item says how soon to act, who is affected and what to do. By email and RSS |
 | [ICS and OT related conferences](https://sectube.tv/categories/ics-and-ot) | ICS and OT related conferences |
 
 ## ICS news article
