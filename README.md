@@ -185,6 +185,7 @@ The rest is just a compilation of my own research. If you are interested, an HTM
 | [MrM8BRH GitHub user resource list](https://github.com/MrM8BRH/CRLJ/blob/main/Red%20Team%20%26%20Penetration%20Testing/ICS%20%26%20SCADA.md) | A smaller version of this github, but not made by myself |
 | [Biero OT/ICS Resource list](https://www.youtube.com/watch?v=dQw4w9WgXcQ&ab_channel=RickAstley) | Refresh button, but I had to put it there at some point. |
 | [Industrial Automation Abbreviation Acronyms – PLC Tutorial Point](https://www.plctutorialpoint.com/industrial-automation-abbreviation-acronyms/) | Wiki of abbreviations - good if, like myself, you hate acronyms because it goes messy if you're versatile |
+| [NERC CIP glossary in plain language](https://gridsafetech.com/resources/nerc-cip-glossary/) | Plain-language definitions of the NERC CIP terms OT teams meet first (BES Cyber System, ESP, EACMS, PACS, Transient Cyber Asset and others). |
 | [Major PLC manufacturers and PLC Software's List – PLC Tutorial Point](https://www.plctutorialpoint.com/major-plc-manufacturers-and-plc-softwares-list/) | List of the major PLC manufacturers & softwares |
 | [Arabic Automation Courses Collection](https://fr.scribd.com/document/674116750/) | Curated list of important automation and PLC courses and resources (Arabic). |
 
@@ -585,6 +586,7 @@ The rest is just a compilation of my own research. If you are interested, an HTM
 | [Custocy](https://www.custocy.ai/) | they do OT stuff |
 | [OTORIO](https://www.otorio.com/) | OT security solutions and exposure management vendor specializing in risk assessment and attack surface management for industrial environments. |
 | [OTbase - OT Asset Management](https://otbase.com/) | OT asset management software for discovering, tracking and managing operational technology assets across industrial networks. |
+| [GridSafe Technology](https://gridsafetech.com/) | On-premises, air-gapped-capable platform that collects NERC CIP evidence read-only from OT devices (firewalls, RTACs, inverters, meters) at solar, wind and battery storage sites. |
 
 # ICS Blue Team
 
